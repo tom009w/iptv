@@ -13161,7 +13161,7 @@
     {
       "id": "direct:aHR0cHM6Ly92cy1jbWFmLXB1c2hiLXVrLWxpdmUuYWthbWFpemVkLm5ldC94PTQvaT11cm46YmJjOnBp",
       "name": "cbbc hd 1080p geoblocked",
-      "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/iptv_hd_abr_v1.mpd",
+      "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/iptv_hd_abr_v1.mpd",
       "logo_url": "https://ui-avatars.com/api/?name=CH1&background=98D8C8&color=fff&size=100&bold=true",
       "category": 0,
       "language": 0,
@@ -24155,6 +24155,114 @@
       "category": 0,
       "language": 0,
       "is_hd": true
+    },
+    {
+      "id": "ZeeCinema.in@HD",
+      "name": "Zee Cinema HD (1080p)",
+      "url": "https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8",
+      "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png",
+      "category": 12,
+      "language": 0,
+      "is_hd": true
+    },
+    {
+      "id": "CTV.in@SD",
+      "name": "CTV (India) (1080p)",
+      "url": "https://stream.ottlive.co.in/ctv/index.m3u8",
+      "logo_url": "https://d3jnkp3lrs2hd5.cloudfront.net/images/320x180/38fc08d3-8427-4330-b42e-23e92744c146.jpg",
+      "category": 0,
+      "language": 0,
+      "is_hd": true
+    },
+    {
+      "id": "DTPlay.bo@SD",
+      "name": "DT Play (720p)",
+      "url": "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8",
+      "logo_url": "https://i.imgur.com/2nVIjho.png",
+      "category": 8,
+      "language": 0,
+      "is_hd": true
+    },
+    {
+      "id": "SkySportsFootball.uk@SD",
+      "name": "Sky Sports Football",
+      "url": "https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts",
+      "logo_url": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png",
+      "category": 8,
+      "language": 0,
+      "is_hd": false
+    },
+    {
+      "id": "ME24Tamil.in@SD",
+      "name": "ME24 Tamil (720p)",
+      "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
+      "logo_url": "https://yt3.googleusercontent.com/S0VbxZv3csKk0_O9fcExcgWKssT1nUlHXT1uiyIuIlCYCu4_1EtJ4kJlgx4Gtwwa5Rbe0f2l=s900-c-k-c0x00ffffff-no-rj",
+      "category": 12,
+      "language": 0,
+      "is_hd": true
+    },
+    {
+      "id": "AdultSwimPrimal.us@SD",
+      "name": "Adult Swim Primal (1080p) [Not 24/7]",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/primal/stream.m3u8",
+      "logo_url": "https://i.imgur.com/fRysIrL.png",
+      "category": 0,
+      "language": 0,
+      "is_hd": true
+    },
+    {
+      "id": "AdultSwimRickandMorty.us@SD",
+      "name": "Adult Swim Rick and Morty (1080p) [Geo-blocked]",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/rick-and-morty/stream.m3u8",
+      "logo_url": "https://i.imgur.com/uPV5CT1.png",
+      "category": 0,
+      "language": 0,
+      "is_hd": true
+    },
+    {
+      "id": "AdultSwimRobotChicken.us@SD",
+      "name": "Adult Swim Robot Chicken (1080p) [Geo-blocked]",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/robot-chicken/stream.m3u8",
+      "logo_url": "https://i.imgur.com/E6EJ14j.png",
+      "category": 0,
+      "language": 0,
+      "is_hd": true
+    },
+    {
+      "id": "AdultSwimSamuraiJack.us@SD",
+      "name": "Adult Swim Samurai Jack (1080p) [Geo-blocked]",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/samurai-jack/stream.m3u8",
+      "logo_url": "https://i.imgur.com/UOZ4VTH.png",
+      "category": 0,
+      "language": 0,
+      "is_hd": true
+    },
+    {
+      "id": "AdultSwimTheVentureBros.us@SD",
+      "name": "Adult Swim The Venture Bros (1080p) [Geo-blocked]",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/venture-bros/stream.m3u8",
+      "logo_url": "https://i.imgur.com/ZwNmt8Y.png",
+      "category": 0,
+      "language": 0,
+      "is_hd": true
+    },
+    {
+      "id": "CartoonNetwork.us@HDEast",
+      "name": "Cartoon Network (United States) HD East (1080p) [Not 24/7;Geo-blocked]",
+      "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+      "category": 0,
+      "language": 0,
+      "is_hd": true
+    },
+    {
+      "id": "FreeStuff.us@SD",
+      "name": "Free Stuff (576p) [Not 24/7]",
+      "url": "https://31u.duckdns.org/hls/stream.m3u8",
+      "logo_url": "https://31u.duckdns.org/logo",
+      "category": 0,
+      "language": 0,
+      "is_hd": false
     }
   ]
 }
