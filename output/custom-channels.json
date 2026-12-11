@@ -13161,7 +13161,7 @@
     {
       "id": "direct:aHR0cHM6Ly92cy1jbWFmLXB1c2hiLXVrLWxpdmUuYWthbWFpemVkLm5ldC94PTQvaT11cm46YmJjOnBp",
       "name": "cbbc hd 1080p geoblocked",
-      "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/iptv_hd_abr_v1.mpd",
+      "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/iptv_hd_abr_v1.mpd",
       "logo_url": "https://ui-avatars.com/api/?name=CH1&background=98D8C8&color=fff&size=100&bold=true",
       "category": 0,
       "language": 0,
@@ -24362,6 +24362,69 @@
       "category": 0,
       "language": 0,
       "is_hd": false
+    },
+    {
+      "id": "MGGTV.fr@SD",
+      "name": "MGG TV",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8",
+      "logo_url": "https://i.imgur.com/TFXXcIB.png",
+      "category": 8,
+      "language": 0,
+      "is_hd": false
+    },
+    {
+      "id": "DisneyXD.us@East",
+      "name": "Disney XD (United States) (1080p)",
+      "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png",
+      "category": 7,
+      "language": 0,
+      "is_hd": true
+    },
+    {
+      "id": "NickJr.il@SD",
+      "name": "Nick Jr. (Israel)",
+      "url": "https://allinonereborn2.online/xc/index.php?id=260738",
+      "logo_url": "https://i.imgur.com/KT4tdQs.png",
+      "category": 7,
+      "language": 0,
+      "is_hd": false
+    },
+    {
+      "id": "Nickelodeon.il@SD",
+      "name": "Nickelodeon (Israel)",
+      "url": "https://allinonereborn2.online/xc/index.php?id=260737",
+      "logo_url": "https://i.imgur.com/E84jnP8.png",
+      "category": 7,
+      "language": 0,
+      "is_hd": false
+    },
+    {
+      "id": "TeenNick.il@SD",
+      "name": "TeenNick (Israel)",
+      "url": "https://allinonereborn2.online/xc/index.php?id=812449",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/TeenNick_logo_2023_%28outline%29.svg/1280px-TeenNick_logo_2023_%28outline%29.svg.png",
+      "category": 7,
+      "language": 0,
+      "is_hd": false
+    },
+    {
+      "id": "TeenNick.pl@SD",
+      "name": "TeenNick (Poland) (1080p)",
+      "url": "https://allinonereborn2.online/xc/index.php?id=689741",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/TeenNick_logo_2023_%28outline%29.svg/1280px-TeenNick_logo_2023_%28outline%29.svg.png",
+      "category": 7,
+      "language": 0,
+      "is_hd": true
+    },
+    {
+      "id": "TVGInfantil.es@SD",
+      "name": "TVG Infantil (1080p)",
+      "url": "https://crtvg-infantil-schlive.flumotion.cloud/crtvglive/smil:channel5PRG.smil/playlist.m3u8",
+      "logo_url": "https://i.imgur.com/brsE5Ow.png",
+      "category": 7,
+      "language": 0,
+      "is_hd": true
     }
   ]
 }
