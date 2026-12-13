@@ -13161,7 +13161,7 @@
     {
       "id": "direct:aHR0cHM6Ly92cy1jbWFmLXB1c2hiLXVrLWxpdmUuYWthbWFpemVkLm5ldC94PTQvaT11cm46YmJjOnBp",
       "name": "cbbc hd 1080p geoblocked",
-      "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/iptv_hd_abr_v1.mpd",
+      "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/iptv_hd_abr_v1.mpd",
       "logo_url": "https://ui-avatars.com/api/?name=CH1&background=98D8C8&color=fff&size=100&bold=true",
       "category": 0,
       "language": 0,
@@ -24425,6 +24425,78 @@
       "category": 7,
       "language": 0,
       "is_hd": true
+    },
+    {
+      "id": "APlusKids.il@SD",
+      "name": "A+ Kids",
+      "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8",
+      "logo_url": "https://imgur.com/ZUVvwC0.png",
+      "category": 7,
+      "language": 0,
+      "is_hd": false
+    },
+    {
+      "id": "FOMO.il@SD",
+      "name": "FOMO",
+      "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8",
+      "logo_url": "https://www.kidstv.co.il/wp-content/uploads/2024/07/fomo-logo-1024x576.png",
+      "category": 7,
+      "language": 0,
+      "is_hd": false
+    },
+    {
+      "id": "Logi.il@SD",
+      "name": "Logi",
+      "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8",
+      "logo_url": "https://www.kidstv.co.il/wp-content/uploads/2024/07/logi-logo-1024x1024.png",
+      "category": 7,
+      "language": 0,
+      "is_hd": false
+    },
+    {
+      "id": "Pele.il@SD",
+      "name": "Pele",
+      "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8",
+      "logo_url": "https://pele.tv/wp-content/uploads/sites/10/2024/04/%D7%9C%D7%95%D7%92%D7%95-%D7%A4%D7%9C%D7%90-%D7%A2%D7%9D-%D7%A8%D7%A7%D7%A2-%D7%A9%D7%A7%D7%95%D7%A3-%D7%95%D7%A7%D7%95%D7%A0%D7%98%D7%95%D7%A8-%D7%9C%D7%91%D7%9F-2-1.png",
+      "category": 7,
+      "language": 0,
+      "is_hd": false
+    },
+    {
+      "id": "Quantum.sv@HD",
+      "name": "Quantum (1080p)",
+      "url": "https://cdn.kift.live/live/quantumtvla/index.m3u8",
+      "logo_url": "https://www.image2url.com/r2/default/images/1796944600461-bd62768e-ac39-4056-8227-c399aafa916d.png",
+      "category": 0,
+      "language": 0,
+      "is_hd": true
+    },
+    {
+      "id": "Yalduti.il@SD",
+      "name": "Yalduti",
+      "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti/live.livx/playlist.m3u8",
+      "logo_url": "https://i.imgur.com/gzEiHXT.png",
+      "category": 7,
+      "language": 0,
+      "is_hd": false
+    },
+    {
+      "id": "YaldutiSongs.il@SD",
+      "name": "Yalduti Songs",
+      "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti_songs/live.livx/playlist.m3u8",
+      "logo_url": "https://i.imgur.com/cAo4Npm.png",
+      "category": 7,
+      "language": 0,
+      "is_hd": false
+    },
+    {
+      "id": "Yoyo.il@SD",
+      "name": "Yoyo",
+      "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8",
+      "logo_url": "https://www.kidstv.co.il/wp-content/uploads/2024/07/yoyo-logo.png",
+      "category": 7,
+      "language": 0,
+      "is_hd": false
     }
   ]
 }
