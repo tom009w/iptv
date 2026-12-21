@@ -13161,7 +13161,7 @@
     {
       "id": "direct:aHR0cHM6Ly92cy1jbWFmLXB1c2hiLXVrLWxpdmUuYWthbWFpemVkLm5ldC94PTQvaT11cm46YmJjOnBp",
       "name": "cbbc hd 1080p geoblocked",
-      "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/iptv_hd_abr_v1.mpd",
+      "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/iptv_hd_abr_v1.mpd",
       "logo_url": "https://ui-avatars.com/api/?name=CH1&background=98D8C8&color=fff&size=100&bold=true",
       "category": 0,
       "language": 0,
@@ -24684,6 +24684,24 @@
       "url": "https://streaming.onnethn.com/CARTOONITO/playlist.m3u8",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
       "category": 0,
+      "language": 0,
+      "is_hd": true
+    },
+    {
+      "id": "IndiaTVAapKiAdalat.in@HD",
+      "name": "India TV Aap Ki Adalat (1080p) [Geo-blocked]",
+      "url": "https://amg01550-amg01550c6-samsung-in-4679.playouts.now.amagi.tv/playlist/amg01550-indiatvfast-indiatvakasamsung-samsungin/playlist.m3u8",
+      "logo_url": "https://play-lh.googleusercontent.com/2IlBX3IQHna8g4g-56vwGWb14K38spcviIh3i7uJCJ32ydfhcKZdOsacgijPkPeerEA",
+      "category": 0,
+      "language": 0,
+      "is_hd": true
+    },
+    {
+      "id": "SmileTV.ru@HD",
+      "name": "Smile TV (720p)",
+      "url": "https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8",
+      "logo_url": "https://static.tildacdn.com/tild3936-3138-4234-b536-326531343933/-_13x.png",
+      "category": 7,
       "language": 0,
       "is_hd": true
     }
